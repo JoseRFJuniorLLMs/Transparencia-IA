@@ -1,6 +1,6 @@
 # Requisitos funcionais — Transparência-IA
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura. Requisitos derivados do catálogo; validar com a área responsável antes de implementar.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/transparencia` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura. Requisitos derivados do catálogo; validar com a área responsável antes de implementar.
 
 ## Módulos e funcionalidades
 
